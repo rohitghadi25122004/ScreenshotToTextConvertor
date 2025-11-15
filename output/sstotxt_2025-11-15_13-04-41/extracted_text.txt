@@ -1,0 +1,51 @@
+
+--- Extracted at 2025-11-15 13:04:44 ---
+File Edit Selection view Go Run < “ eouga - x
+prone: “ ' wre : 00 = oe O=- we +. 8a~ ox
+OPEN EDITORS yoosa Whe Guage rie! seh SLUIE de te
+folders sstotext
+X — mainpy Screens. > ssto Aa ab # 1of2 os x
+gitignore
+Readmemd lygort. caret Vllupdate —mainpy_ to store all
+A
+wv ROHIT tie Eapost cap ss timestamped folders inside an" output
+‘older:
+> output 1s insert preprocessing
+1 v Screenshat-to-Text inpors extract_text . : es
+> _pycache_ ‘
+main(): rainy
+> wwscode intl’
+print(
+> output print(” Done! Now all timestamped folders will be
+gitignore print” stored inside F output
+capture py
+main, 22
+Py tinest . output/
+ocr py nese . =) | sstotxt_2025-11-15 10-30-4
+te output_base L- screen. pny
+UH Py output_dir -path.join(output_base, ‘s¢ ‘timestamp ’") oe
+> sstobet_ 2025-11-15 1.4 cs.makedins(output dir, exist_oke [> processed. ong
+> sstobet_2025-11-15_1.. extracted_text. txt
+processed png print( "‘n. output_dir’.’) [— sstotxt_2025-11-15 10-31-2
+Readmemd T screen. png
+screen on : [- processed.png
+png LL extracted_text. txt
+print(’ 4n 2, "y _ sstotxt_2025-11-15 10-32-1
+screenshot_path = cap_ss(os.path. join: output_dir, se) L- screen. png
+neint? cereenchnt naths'} L_ processed. png
+Png Sot ere TERMINA_ BoD 3 Pythor Debug Consoe +v (J fy = 03 x ‘_ extracted_text. txt
+VAL files saved in *./output/sstotxt_2625-11-15 13-03-48/" folder: Each run creates a new timestamped
+~ screen.png (original screenshot) subfolder inside *~ output . All previous
+~ processed.png (processed inage) results are preserved.
+~ extracted _text.txt (extracted text)
+cy og
+Run again to create a new timestanped folder with new results!
+PS C:\Users\ipis\Desktop\ROHIT> 0
+PS C:\Users\ipis\Desktop\ROHIT>
+PS C:\Users\ipis\Desktop\ROHIT> c:; cd 58 soot 2
+> OUTLINE Agenty Autoy
+> TIMELINE 0
+x @oA0 & Ln22,Col50 Spaces:4 UTES {} Python @ 3139 O
+
+. Ss a « 13:04
+. M 9 25°C sunny A Gd) LENG io sos

@@ -1,0 +1,162 @@
+
+--- Extracted at 2025-11-15 13:03:52 ---
+File Selection
+
+(e
+
+edit View
+
+EXPLORER
+
+© OPEN EDITORS
+x mainpy Seeens.
+gitignore
+Readmemd
+vronT & & CG
+> output
+1 v Screenshat-to-Text
+> _pycache_
+> wwscode
+¥ output
+gitignore
+capture py
+main py
+octpy
+utils. py
+> sstobet_ 2025-11-15 1.4
+> sstobet_ 2025-11-15 1.4
+processed png
+Readmemd
+screen.png
+
+> OUTLINE
+> TIMELINE
+x @oho0 p
+
+‘CAUsers\ipis\Desktop\ROHIMScreenshot-to-Text\capturepy
+
+Go Run <
+
+oo
+
+> ssto
+
+iyoort sateti
+tare Inpost cap_ss
+lz irzort preprocessing
+
+inpost extract_text
+main():
+
+print("= * 68)
+
+print (” sorte )
+print("= * 68)
+
+w= -eHON()  strftime ("fy
+
+Salles Lain
+
+output_dir sevotc_{timestamp}
+cs.makedirs(output_dir, exist_ok= — }
+print( *n. output_dir’")
+
+28
+
+= "y
+path. join:output_dir,
+screenshot_path’" )
+
+print( \ni i?
+screenshot_path
+
+YALL files saved in ‘output/sstotxt_2025-11-15 13-@3-26/" folder:
+- screen.png (original screenshot)
+- processed. png (processed image)
+- extracted _text.txt (extracted text)
+
+Run again to create a new timestamped folder with new results!
+PS C:\Users\ipis\Desktop\ROHIT>
+
+PS C:\Users\ipis\Desktop\ROHIT>
+
+PS C:\Users\ipis\Desktop\ROHIT> c:; cd
+
+Lo)
+
+Se
+
+9
+
+ROHIT
+
+384 Pytnor Debug Consoe ++ ti
+
+Ln 28, Col 5
+
+25°C sunny
+
+GDOd —
+
+Hee tv 28 0 x
+
+© screen.png — original screenshot
+
+© processecipng — processed
+image (grayscale ~ threshold
+
+©» extracted texttxt — extracted
+
+text (new file, not appended)
+
+How it works:
+
+1. mainpy creates a new folder with
+current timestamp
+
+2, Passes folder path to capture,py
+
+utilspy .and — ocrpy
+
+3. all outputs stored in that unique
+folder
+
+4, Run again — creates new folder with
+new timestamp
+
+5. All previous results preserved in their
+own folders
+
+Runt
+
+C:\Users\ipis\AppData\Local\pr
+
+First run creates: sstotxt_2025-11-15_19-
+30-45/
+
+cy yx Secondrrun creates: sstotxt_2025-11-
+
+15_18-31-20/
+And so on.
+
+All outputs are preserved independently!
+
+ceooag
+
+2
+
+the output folders should be stored
+inside imag
+
+Agent autov SP
+
+8
+13083
+ast1-205
+
+1) Python
+A & &) eng
+
+Spaces-4 UTES CRLF 31139
+
+Qa

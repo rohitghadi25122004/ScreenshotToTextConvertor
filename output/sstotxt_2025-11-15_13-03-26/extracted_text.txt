@@ -1,0 +1,135 @@
+
+--- Extracted at 2025-11-15 13:03:29 ---
+File Edit Selection View
+
+QO Peron
+
+\ OPEN EDITORS
+x mainpy Sceens
+gitignore
+Reacmemd
+¥ ROHIT
+© Screenshot-to-Text
+1 > _pycache_
+> wscode
+© output
+gitignore
+capture.py
+mainpy
+ocr.py
+utilspy
+> sstotxt_ 2025-11-15 1.
+> sstotxt_ 2025-11-15 1.
+processed.png
+Reacmemd
+screen.png
+
+> OUTLINE
+> TIMELINE
+
+x Ooho Pp
+
+Go Run <
+
+oo
+
+> ssto
+
+iyoort sateti
+tare Inpost cap_ss
+lz irzort preprocessing
+extract_text
+
+inj
+
+main():
+print”
+print (”
+26 print”
+
+timestamp now() strftime ("i <2
+output_dir _{timestamp}
+cs.makedirs(output_dir, exist_ok- — }
+print( *n. output_dir’")
+
+= "y
+
+print( \ni i?
+screenshot_path
+
+YALL files saved in ‘sstotxt_2625-11-15 13-62-40/" folder:
+- screen.png (original screenshot)
+- processed. png (processed image)
+- extracted _text.txt (extracted text)
+
+Run again to create a new timestamped folder with new results!
+PS C:\Users\ipis\Desktop\ROHIT>
+
+PS C:\Users\ipis\Desktop\ROHIT>
+
+PS C:\Users\ipis\Desktop\ROHIT> c:; cd
+
+- ™& G9
+
+path. join:output_dir,
+screenshot_path
+
+$8 Pvhor Devugconsoe +v (DW = 2 x
+
+GDOd —
+
+oy De ce tv OB Ox
+
+© screen.png  — original screenshot
+
+© processed.png — processed
+image (grayscale - threshold)
+
+©» extracted texttxt — extracted
+text (new file, not appended)
+
+How it works:
+
+1. mainpy creates a new folder with
+current timestamp
+
+2, Passes folder path to capture,py
+
+utilspy .and — ocrpy
+
+3. all outputs stored in that unique
+folder
+
+4, Run again — creates new folder with
+new timestamp
+
+5. All previous results preserved in their
+own folders
+
+Runt
+
+C:\Users\ipis\AppData\Local\pr
+
+First run creates: sstotxt_2025-11-15_19-
+30-45/
+
+Second run creates: sstotxt_2025-11-
+15_18-31-20/
+
+And so on.
+
+All outputs are preserved independently!
+
+ceooag
+
+2
+
+the output folders should be stored
+inside imag
+
+Agent autov SP
+
+ln 20,Col20. Spaces: UT-8 CRLF {] Python @B 3139 O
+
+. nana 13:03
+25°C sunny BO) DANG js toms FA
